@@ -23,6 +23,7 @@ vanilla Javascript (for the web), which I have collated and categorised. Most of
 - Wes Bos' [Javascript 30](https://javascript30.com/)- a free 30-video vanilla JS tutorial series.
 - [Javascript the Good Parts](http://bdcampbell.net/javascript/book/javascript_the_good_parts.pdf) by Douglas Crockford- free book in pdf format
 - Anjana Vakil: Learning Functional Programming with JavaScript- 30 min [youtube video](https://www.youtube.com/watch?v=e-5obm1G_FY)
+- [BestJSON: Preserve Large Numbers and Identifiers in JSON](https://bestjson.com/learn/json-large-numbers) - a short guide to JavaScript safe-integer limits, JSON round-trip precision, and string identifiers.
 
 ### CSS
 - [CSS Diner](https://flukeout.github.io/)- learn the different css selectors
